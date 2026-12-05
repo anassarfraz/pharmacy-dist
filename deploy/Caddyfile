@@ -1,0 +1,6 @@
+# PharmaCare POS - Local Domain Reverse Proxy
+# Binds to Port 80 for seamless access across local Wi-Fi / LAN
+
+pharmacy.local, pos.local, localhost:80 {
+    reverse_proxy localhost:3000
+}
