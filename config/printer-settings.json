@@ -1,0 +1,17 @@
+{
+  "softwareEngineer": {
+    "_comment": "FIXED - Software Enquiry Contact - NOT EDITABLE BY USERS",
+    "contactPhone": "03117765261",
+    "footerText": "For software enquiry contact on WhatsApp: 03117765261",
+    "version": "1.0.0",
+    "licenseInfo": "Licensed Software - Unauthorized copying prohibited"
+  },
+  "technicalDefaults": {
+    "_comment": "Default technical printer settings - Software Engineer can modify",
+    "paperSize": "80mm",
+    "paperWidth": 80,
+    "charactersPerLine": 42,
+    "encoding": "UTF-8",
+    "thermalPrinter": true
+  }
+}
